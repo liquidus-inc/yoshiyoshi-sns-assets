@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-11-29",
   "images": [
     {
       "id": "morning-001",
@@ -223,6 +223,45 @@
       "used": true
     },
     {
+      "id": "morning-018",
+      "url": "https://raw.githubusercontent.com/liquidus-inc/yoshiyoshi-sns-assets/main/images/morning-018.jpg",
+      "slot": "morning",
+      "character": [
+        "よしもち"
+      ],
+      "text_on_image": "くつした、はけたね。えらいよ／よしよし係",
+      "description": "よしもちがしましまのくつしたを両手で持ってにっこりしている。「くつした、はけたね。えらいよ」のひとこと",
+      "alt": "よしもちが朝の光の中で、しましまのくつしたを両手で持ち上げているイラスト。「くつした、はけたね。えらいよ」と書いてある",
+      "created_at": "2026-11-29",
+      "used": false
+    },
+    {
+      "id": "morning-019",
+      "url": "https://raw.githubusercontent.com/liquidus-inc/yoshiyoshi-sns-assets/main/images/morning-019.jpg",
+      "slot": "morning",
+      "character": [
+        "ギャルもち"
+      ],
+      "text_on_image": "寝ぐせもかわいいじゃん！／よしよし係",
+      "description": "ギャルもちが手鏡を見ながらウインクしている。巻き髪から寝ぐせがぴょこんと出ている。「寝ぐせもかわいいじゃん！」のひとこと",
+      "alt": "ギャルもちが手鏡を指さしてウインクしているイラスト。金色の巻き髪から寝ぐせが一本はねている。「寝ぐせもかわいいじゃん！」と書いてある",
+      "created_at": "2026-11-29",
+      "used": false
+    },
+    {
+      "id": "morning-020",
+      "url": "https://raw.githubusercontent.com/liquidus-inc/yoshiyoshi-sns-assets/main/images/morning-020.jpg",
+      "slot": "morning",
+      "character": [
+        "ママもち"
+      ],
+      "text_on_image": "マフラー巻いて、あったかくね／よしよし係",
+      "description": "ママもちがやわらかいピンクのマフラーを差し出している。「マフラー巻いて、あったかくね」のひとこと",
+      "alt": "ママもちがピンクの毛糸のマフラーを両手で差し出しているイラスト。「マフラー巻いて、あったかくね」と書いてある",
+      "created_at": "2026-11-29",
+      "used": false
+    },
+    {
       "id": "noon-001",
       "url": "https://raw.githubusercontent.com/liquidus-inc/yoshiyoshi-sns-assets/main/images/noon-001.jpg",
       "slot": "noon",
@@ -427,6 +466,33 @@
       "used": true
     },
     {
+      "id": "noon-016",
+      "url": "https://raw.githubusercontent.com/liquidus-inc/yoshiyoshi-sns-assets/main/images/noon-016.jpg",
+      "slot": "noon",
+      "character": [
+        "お世話係もち",
+        "よしもち"
+      ],
+      "text_on_image": "開発日記／もちたちのおひるね、見守り中です／よしよし係",
+      "description": "開発日記風。よしもちがクッションでおひるねしていて、お世話係もちがそっと見守っている。「開発日記 もちたちのおひるね、見守り中です」",
+      "alt": "クッションの上でおひるねするよしもちを、お世話係もちが口に指をあてて見守っているイラスト。「開発日記」「もちたちのおひるね、見守り中です」と書いてある",
+      "created_at": "2026-11-29",
+      "used": false
+    },
+    {
+      "id": "noon-017",
+      "url": "https://raw.githubusercontent.com/liquidus-inc/yoshiyoshi-sns-assets/main/images/noon-017.jpg",
+      "slot": "noon",
+      "character": [
+        "お世話係もち"
+      ],
+      "text_on_image": "寒い日、どれであったまる？／こたつ／毛布／湯たんぽ／よしよし係",
+      "description": "投票用。お世話係もちが3つの絵の札を見せて「寒い日、どれであったまる？」と聞いている（こたつ・毛布・湯たんぽ）",
+      "alt": "お世話係もちの横に、こたつ・毛布・湯たんぽの絵の札が3つ並んでいるイラスト。「寒い日、どれであったまる？」と書いてある",
+      "created_at": "2026-11-29",
+      "used": false
+    },
+    {
       "id": "night-001",
       "url": "https://raw.githubusercontent.com/liquidus-inc/yoshiyoshi-sns-assets/main/images/night-001.jpg",
       "slot": "night",
@@ -598,6 +664,32 @@
       "used": false
     },
     {
+      "id": "night-014",
+      "url": "https://raw.githubusercontent.com/liquidus-inc/yoshiyoshi-sns-assets/main/images/night-014.jpg",
+      "slot": "night",
+      "character": [
+        "よしもち"
+      ],
+      "text_on_image": "なにもない日も、ちゃんと一日だよ／よしよし係",
+      "description": "夜空に「なにもない日も、ちゃんと一日だよ」。下で小さな星をだきしめる小さなよしもち",
+      "alt": "月と星のラベンダー色の夜空に「なにもない日も、ちゃんと一日だよ」の文字。下で小さなよしもちが光る星をだきしめている",
+      "created_at": "2026-11-29",
+      "used": false
+    },
+    {
+      "id": "night-015",
+      "url": "https://raw.githubusercontent.com/liquidus-inc/yoshiyoshi-sns-assets/main/images/night-015.jpg",
+      "slot": "night",
+      "character": [
+        "ギャルもち"
+      ],
+      "text_on_image": "今夜はもう、なにもしなくてOK〜！／よしよし係",
+      "description": "夜空に「今夜はもう、なにもしなくてOK〜！」。下でふわふわの雲にねころんでOKサインをする小さなギャルもち",
+      "alt": "月と星のラベンダー色の夜空に「今夜はもう、なにもしなくてOK〜！」の文字。下で小さなギャルもちが雲にねころんでOKサインをしている",
+      "created_at": "2026-11-29",
+      "used": false
+    },
+    {
       "id": "comic-001",
       "url": "https://raw.githubusercontent.com/liquidus-inc/yoshiyoshi-sns-assets/main/images/comic-001.jpg",
       "slot": "comic",
@@ -752,6 +844,32 @@
       "alt": "4コマ漫画。1コマ目、ソファでひとり「今日だれとも話してない…」。2コマ目、ギャルもちが現れて「え、あたしと話そ！」。3コマ目、ギャルもちが頭をなでて「今日もおつかれ！よしよし〜」。4コマ目、ギャルもちが「でね、でね〜！」と話し続け、人が満足そうに「…一週間分しゃべった」",
       "created_at": "2026-11-26",
       "used": true
+    },
+    {
+      "id": "comic-013",
+      "url": "https://raw.githubusercontent.com/liquidus-inc/yoshiyoshi-sns-assets/main/images/comic-013.jpg",
+      "slot": "comic",
+      "character": [
+        "よしもち"
+      ],
+      "text_on_image": "①／雨で気分もどんより…／②／ぼく、来たよ／③／雨の日はゆっくりでいいよ。よしよし／④／しっけで、ふくらんじゃった／…ふふっ、まるい／よしよし係",
+      "description": "4コマ漫画。雨の日にどんよりする人のところへよしもちが来て、頭をなでて「雨の日はゆっくりでいいよ」。最後はよしもちがしっけでまんまるにふくらんで、人がふふっと笑う",
+      "alt": "4コマ漫画。1コマ目、雨の窓辺で「雨で気分もどんより…」。2コマ目、よしもちが現れて「ぼく、来たよ」。3コマ目、よしもちが頭をなでて「雨の日はゆっくりでいいよ。よしよし」。4コマ目、まんまるにふくらんだよしもちが「しっけで、ふくらんじゃった」、人が笑って「…ふふっ、まるい」",
+      "created_at": "2026-11-29",
+      "used": false
+    },
+    {
+      "id": "comic-014",
+      "url": "https://raw.githubusercontent.com/liquidus-inc/yoshiyoshi-sns-assets/main/images/comic-014.jpg",
+      "slot": "comic",
+      "character": [
+        "ママもち"
+      ],
+      "text_on_image": "①／今日の失敗、思い出しちゃう…／②／あらあら、どうしたの／③／よく考えたわね。もう十分よ。よしよし／④／はい、ここからお茶会よ／…切りかえ早い／よしよし係",
+      "description": "4コマ漫画。失敗を思い出して落ち込む人のところへママもちが来て、頭をなでて「よく考えたわね。もう十分よ」。最後は机がいきなりお茶会になり、人が「…切りかえ早い」",
+      "alt": "4コマ漫画。1コマ目、机で頭をかかえて「今日の失敗、思い出しちゃう…」。2コマ目、ママもちが来て「あらあら、どうしたの」。3コマ目、ママもちが頭をなでて「よく考えたわね。もう十分よ。よしよし」。4コマ目、机がお茶とお菓子でいっぱいになり、ママもちが「はい、ここからお茶会よ」、人が「…切りかえ早い」",
+      "created_at": "2026-11-29",
+      "used": false
     }
   ]
 }
