@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-05",
   "images": [
     {
       "id": "morning-001",
@@ -301,6 +301,45 @@
       "used": true
     },
     {
+      "id": "morning-024",
+      "url": "https://raw.githubusercontent.com/liquidus-inc/yoshiyoshi-sns-assets/main/images/morning-024.jpg",
+      "slot": "morning",
+      "character": [
+        "よしもち"
+      ],
+      "text_on_image": "つめたい朝だね。ゆっくり起きよ／よしよし係",
+      "description": "寒い朝、よしもちが厚いおふとんから顔だけ出して、白い息をはいている。「つめたい朝だね。ゆっくり起きよ」のひとこと",
+      "alt": "厚いおふとんから顔だけ出したよしもちが、白い息をはいているイラスト。「つめたい朝だね。ゆっくり起きよ」と書いてある",
+      "created_at": "2026-12-05",
+      "used": false
+    },
+    {
+      "id": "morning-025",
+      "url": "https://raw.githubusercontent.com/liquidus-inc/yoshiyoshi-sns-assets/main/images/morning-025.jpg",
+      "slot": "morning",
+      "character": [
+        "ギャルもち"
+      ],
+      "text_on_image": "お湯わかしただけで天才〜！／よしよし係",
+      "description": "ギャルもちが、湯気の出ているやかんの横で親指を立ててウインクしている。「お湯わかしただけで天才〜！」のひとこと",
+      "alt": "湯気の出ているやかんの横で、ギャルもちが親指を立ててウインクしているイラスト。「お湯わかしただけで天才〜！」と書いてある",
+      "created_at": "2026-12-05",
+      "used": false
+    },
+    {
+      "id": "morning-026",
+      "url": "https://raw.githubusercontent.com/liquidus-inc/yoshiyoshi-sns-assets/main/images/morning-026.jpg",
+      "slot": "morning",
+      "character": [
+        "ママもち"
+      ],
+      "text_on_image": "上着、もう一枚着ていきなさいね／よしよし係",
+      "description": "ママもちが、やわらかいカーディガンを両手で広げてさし出しながらほほえんでいる。「上着、もう一枚着ていきなさいね」のひとこと",
+      "alt": "ママもちがカーディガンを両手で広げてさし出しているイラスト。「上着、もう一枚着ていきなさいね」と書いてある",
+      "created_at": "2026-12-05",
+      "used": false
+    },
+    {
       "id": "noon-001",
       "url": "https://raw.githubusercontent.com/liquidus-inc/yoshiyoshi-sns-assets/main/images/noon-001.jpg",
       "slot": "noon",
@@ -575,6 +614,49 @@
       "used": false
     },
     {
+      "id": "noon-021",
+      "url": "https://raw.githubusercontent.com/liquidus-inc/yoshiyoshi-sns-assets/main/images/noon-021.jpg",
+      "slot": "noon",
+      "character": [
+        "お世話係もち"
+      ],
+      "text_on_image": "ねる前のおとも、どれ派？／ぬいぐるみ／ホットミルク／しずかな音楽／よしよし係",
+      "description": "投票用。お世話係もちが3つの絵の札を見せて「ねる前のおとも、どれ派？」と聞いている（ぬいぐるみ・ホットミルク・しずかな音楽）",
+      "alt": "お世話係もちの横に、ぬいぐるみ・ホットミルク・しずかな音楽の絵の札が3つ並んでいるイラスト。「ねる前のおとも、どれ派？」と書いてある",
+      "created_at": "2026-12-05",
+      "used": false
+    },
+    {
+      "id": "noon-022",
+      "url": "https://raw.githubusercontent.com/liquidus-inc/yoshiyoshi-sns-assets/main/images/noon-022.jpg",
+      "slot": "noon",
+      "character": [
+        "お世話係もち",
+        "よしもち",
+        "ギャルもち",
+        "ママもち"
+      ],
+      "text_on_image": "開発日記／もちたち、おしくらまんじゅう中です／よしよし係",
+      "description": "開発日記風。よしもち・ギャルもち・ママもちがぎゅっとくっついておしくらまんじゅうをしていて、お世話係もちがノートを書いている。「開発日記 もちたち、おしくらまんじゅう中です」",
+      "alt": "よしもち・ギャルもち・ママもちがほっぺをくっつけておしくらまんじゅうをしていて、そばでお世話係もちがノートを書いているイラスト。「開発日記」「もちたち、おしくらまんじゅう中です」と書いてある",
+      "created_at": "2026-12-05",
+      "used": false
+    },
+    {
+      "id": "noon-023",
+      "url": "https://raw.githubusercontent.com/liquidus-inc/yoshiyoshi-sns-assets/main/images/noon-023.jpg",
+      "slot": "noon",
+      "character": [
+        "お世話係もち",
+        "ママもち"
+      ],
+      "text_on_image": "今日のひと休み、なにする？／のびをする／お茶を飲む／ぼーっとする／よしよし係",
+      "description": "投票用。お世話係もちとママもちが3つの絵の札を見せて「今日のひと休み、なにする？」と聞いている（のびをする・お茶を飲む・ぼーっとする）",
+      "alt": "お世話係もちとママもちの横に、のびをする・お茶を飲む・ぼーっとするの絵の札が3つ並んでいるイラスト。「今日のひと休み、なにする？」と書いてある",
+      "created_at": "2026-12-05",
+      "used": false
+    },
+    {
       "id": "night-001",
       "url": "https://raw.githubusercontent.com/liquidus-inc/yoshiyoshi-sns-assets/main/images/night-001.jpg",
       "slot": "night",
@@ -785,6 +867,19 @@
       "used": false
     },
     {
+      "id": "night-017",
+      "url": "https://raw.githubusercontent.com/liquidus-inc/yoshiyoshi-sns-assets/main/images/night-017.jpg",
+      "slot": "night",
+      "character": [
+        "ギャルもち"
+      ],
+      "text_on_image": "今日のあなた、ちゃんとよくやったよ／よしよし係",
+      "description": "夜空に「今日のあなた、ちゃんとよくやったよ」。下で雲にすわって小さな星をかかげる小さなギャルもち",
+      "alt": "月と星のラベンダー色の夜空に「今日のあなた、ちゃんとよくやったよ」の文字。下で小さなギャルもちが雲にすわって小さな星をかかげている",
+      "created_at": "2026-12-05",
+      "used": false
+    },
+    {
       "id": "comic-001",
       "url": "https://raw.githubusercontent.com/liquidus-inc/yoshiyoshi-sns-assets/main/images/comic-001.jpg",
       "slot": "comic",
@@ -991,6 +1086,32 @@
       "alt": "4コマ漫画。1コマ目、ベンチで前髪をさわって「髪切ったの、だれも気づかない…」。2コマ目、ギャルもちが来て「え、待って！」。3コマ目、ギャルもちが頭をなでて「前髪、めっちゃいい感じじゃん！よしよし」。4コマ目、巻き髪をなびかせて「あたしも切ったの！」、人が首をかしげて「…どこを？」",
       "created_at": "2026-12-02",
       "used": true
+    },
+    {
+      "id": "comic-017",
+      "url": "https://raw.githubusercontent.com/liquidus-inc/yoshiyoshi-sns-assets/main/images/comic-017.jpg",
+      "slot": "comic",
+      "character": [
+        "ママもち"
+      ],
+      "text_on_image": "①／部屋、片づけられない…／②／あらまあ、おじゃまするわね／③／いそがしかった証拠よ。よしよし／④／はい、あなたもおふとんに片づけ／…自分まで？／よしよし係",
+      "description": "4コマ漫画。部屋が片づけられず落ち込む人のところへママもちが来て、頭をなでて「いそがしかった証拠よ」。最後は部屋といっしょに人までおふとんに「片づけ」られて「…自分まで？」",
+      "alt": "4コマ漫画。1コマ目、散らかった部屋で「部屋、片づけられない…」。2コマ目、ママもちがのぞいて「あらまあ、おじゃまするわね」。3コマ目、ママもちが頭をなでて「いそがしかった証拠よ。よしよし」。4コマ目、片づいた部屋で人がおふとんに入れられ「はい、あなたもおふとんに片づけ」、人が「…自分まで？」",
+      "created_at": "2026-12-05",
+      "used": false
+    },
+    {
+      "id": "comic-018",
+      "url": "https://raw.githubusercontent.com/liquidus-inc/yoshiyoshi-sns-assets/main/images/comic-018.jpg",
+      "slot": "comic",
+      "character": [
+        "ギャルもち"
+      ],
+      "text_on_image": "①／寝坊しちゃった…／②／おはよ〜！来たよ！／③／いっぱい寝れたってことじゃん！よしよし／④／あたしも今起きた〜／…すごい寝ぐせ／よしよし係",
+      "description": "4コマ漫画。寝坊して落ち込む人のところへギャルもちが来て、頭をなでて「いっぱい寝れたってことじゃん！」。最後はギャルもちも巻き髪がふくらんだ寝ぐせで「あたしも今起きた〜」",
+      "alt": "4コマ漫画。1コマ目、目ざまし時計を見て「寝坊しちゃった…」。2コマ目、ギャルもちが来て「おはよ〜！来たよ！」。3コマ目、ギャルもちが頭をなでて「いっぱい寝れたってことじゃん！よしよし」。4コマ目、巻き髪がふくらんだギャルもちが「あたしも今起きた〜」、人が笑って「…すごい寝ぐせ」",
+      "created_at": "2026-12-05",
+      "used": false
     }
   ]
 }
